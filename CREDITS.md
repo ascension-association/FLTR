@@ -17,11 +17,11 @@ The lists FLTR uses to block harmful sites, and the engine that recognizes apps.
 | [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | Fake news list | [GitHub Sponsors](https://github.com/sponsors/StevenBlack) |
 | [BadBlock](https://github.com/celenityy/BadBlock) by celenity | Allowlists that keep captive portals, certificate checks, time sync and captchas working | [Donate](https://celenity.dev/donate) |
 | [Stalkerware indicators](https://github.com/AssoEchap/stalkerware-indicators) by [Echap](https://echap.eu.org/) | Blocks known stalkerware | [Support Echap](https://echap.eu.org/nous-soutenir/): [HelloAsso](https://www.helloasso.com/associations/echap/formulaires/1/widget), [Liberapay](https://liberapay.com/Echap/), [PayPal](https://www.paypal.com/paypalme/AssoEchap) |
-| [CERT Polska warning list](https://cert.pl/en/warning-list) | Phishing and fraud domains | — |
+| [CERT Polska warning list](https://cert.pl/en/warning-list) | Phishing and fraud domains | Public service of Poland's national CERT |
 | [FireHOL IP lists](https://github.com/firehol/blocklist-ipsets) | Malicious IP ranges, Tor exits and open proxies | [Star on GitHub](https://github.com/firehol/blocklist-ipsets) |
 | [X4BNet VPN lists](https://github.com/X4BNet/lists_vpn) | IP ranges of commercial VPN servers | [Star on GitHub](https://github.com/X4BNet/lists_vpn) |
 | [DoH IP blocklists](https://github.com/dibdot/DoH-IP-blocklists) by Dirk Brenken | IP addresses of encrypted DNS servers | [Star on GitHub](https://github.com/dibdot/DoH-IP-blocklists) |
-| [IPdeny](https://www.ipdeny.com/) | Country IP ranges | — |
+| [IPdeny](https://www.ipdeny.com/) | Country IP ranges | Free public service; they ask for a link back |
 | [JA4+](https://github.com/FoxIO-LLC/ja4) by FoxIO | The JA4 fingerprints FLTR uses to tell which app or browser opened a connection | [Star on GitHub](https://github.com/FoxIO-LLC/ja4) |
 
 ## The appliance
