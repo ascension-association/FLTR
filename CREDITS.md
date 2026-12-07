@@ -82,5 +82,6 @@ The open source tools FLTR is developed, built and released with.
 |---|---|
 | [Cloudflare speed test](https://speed.cloudflare.com/) | The appliance's on-demand internet speed test |
 | [GitHub](https://github.com/) | Code hosting, builds and release downloads |
+| [Claude](https://claude.ai/) by Anthropic | AI assistant for writing, reviewing and testing code, and for releases |
 
 Missing someone? Please [open an issue](https://github.com/ascension-association/FLTR/issues) or a pull request.
