@@ -1,12 +1,8 @@
 # Credits
 
-FLTR stands on the work of many open source projects and the people who keep
-them going. Thank you. If FLTR helps your family, please consider supporting
-the projects below too: most are maintained by volunteers or small teams.
+FLTR stands on the work of many open source projects and the people who keep them going. Thank you. If FLTR helps your family, please consider supporting the projects below too: most are maintained by volunteers or small teams.
 
-Donation links are the ones each project publishes itself. Where a project
-doesn't take donations, a star on GitHub, a bug report, or a mention is a
-welcome way to say thanks.
+Donation links are the ones each project publishes itself. Where a project doesn't take donations, a star on GitHub, a bug report, or a mention is a welcome way to say thanks.
 
 ## Filtering and blocklists
 
