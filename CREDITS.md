@@ -48,7 +48,7 @@ The operating system, update platform and libraries the FLTR appliance runs on.
 
 | Project | What FLTR uses it for | Support |
 |---|---|---|
-| [Jetpack Compose](https://github.com/androidx/androidx) and [Material 3](https://github.com/material-components/material-components-android) | The app's interface and icons | Star on GitHub |
+| [Jetpack Compose and Material 3](https://github.com/androidx/androidx) | The app's interface and icons | Star on GitHub |
 | [Kotlin](https://github.com/JetBrains/kotlin), [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) and [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | The app's language and libraries | Star on GitHub |
 | [Nunito](https://github.com/googlefonts/nunito) by Vernon Adams | The app's typeface (SIL Open Font License) | Star on GitHub |
 | [OkHttp](https://github.com/square/okhttp) | Talks to the appliance | Star on GitHub |
