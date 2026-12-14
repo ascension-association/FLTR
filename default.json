@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "FLTR update policy, shared by every FLTR repository: one grouped pull request per repository each week; security fixes right away.",
+  "description": "FLTR update policy, shared by every FLTR repository: one grouped pull request per repository each week, plus a dev-tools one that merges itself once checks pass; security fixes right away.",
   "extends": ["config:recommended", "schedule:weekly", "group:all"],
   "assignees": ["ben-auo"],
   "labels": ["dependencies"],
@@ -26,6 +26,14 @@
       "description": "Propose new Go versions for the go directive in go.mod",
       "matchDatasources": ["golang-version"],
       "rangeStrategy": "bump"
+    },
+    {
+      "description": "Dev tools (Prettier and GitHub Actions): minor and patch updates get their own pull request, which merges itself once the required checks pass",
+      "matchManagers": ["github-actions", "custom.regex"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "dev tools",
+      "automerge": true,
+      "automergeType": "pr"
     }
   ]
 }
