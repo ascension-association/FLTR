@@ -1,36 +1,30 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "FLTR update policy, shared by every FLTR repository: one grouped pull request per repository each week; security fixes right away.",
-  "extends": [
-    "config:recommended",
-    "schedule:weekly",
-    "group:all"
-  ],
-  "assignees": [
-    "ben-auo"
-  ],
-  "labels": [
-    "dependencies"
-  ],
-  "postUpdateOptions": [
-    "gomodTidy"
-  ],
+  "extends": ["config:recommended", "schedule:weekly", "group:all"],
+  "assignees": ["ben-auo"],
+  "labels": ["dependencies"],
+  "postUpdateOptions": ["gomodTidy"],
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
     "enabled": true,
-    "schedule": [
-      "at any time"
-    ],
-    "labels": [
-      "security"
-    ]
+    "schedule": ["at any time"],
+    "labels": ["security"]
   },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Versions in workflows marked with a \"# renovate:\" comment, such as Prettier's",
+      "managerFilePatterns": ["/^\\.github/workflows/[^/]+\\.ya?ml$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+\\w+: (?<currentValue>\\S+)"
+      ]
+    }
+  ],
   "packageRules": [
     {
       "description": "Propose new Go versions for the go directive in go.mod",
-      "matchDatasources": [
-        "golang-version"
-      ],
+      "matchDatasources": ["golang-version"],
       "rangeStrategy": "bump"
     }
   ]

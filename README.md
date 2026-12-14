@@ -6,9 +6,9 @@ Internet Protection for Everyone
 
 Our technology is as open as our mission:
 
-  - [Server appliance](https://github.com/ascension-association/FLTR-appliance)
-  - [Android app](https://github.com/ascension-association/FLTR-android)
-  - iOS app (TBD)
-  - [Website](https://github.com/ascension-association/FLTR-website)
+- [Server appliance](https://github.com/ascension-association/FLTR-appliance)
+- [Android app](https://github.com/ascension-association/FLTR-android)
+- iOS app (TBD)
+- [Website](https://github.com/ascension-association/FLTR-website)
 
 Join our community and enjoy a safer and healthier digital experience!
