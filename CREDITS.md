@@ -81,10 +81,11 @@ The open source tools FLTR is developed, built and released with.
 
 ## Services
 
-| Service                                                                      | What FLTR uses it for                                                  |
-| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| [Claude](https://claude.ai/) by Anthropic                                    | AI assistant for writing, reviewing and testing code, and for releases |
-| [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                             |
-| [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                          |
+| Service                                                                      | What FLTR uses it for                                                               |
+| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [Claude](https://claude.ai/) by Anthropic                                    | AI assistant for writing, reviewing and testing code, and for releases              |
+| [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                          |
+| [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                                       |
+| [Safe Surfer](https://safesurfer.io/)                                        | The appliance's default upstream DNS resolvers, which add family-friendly filtering |
 
 Missing someone? Please [open an issue](https://github.com/ascension-association/FLTR/issues) or a pull request.
