@@ -69,6 +69,7 @@ The open source tools FLTR is developed, built and released with.
 | [GitHub CLI](https://github.com/cli/cli)                                                         | Pull requests and releases                                                      | Star on GitHub                                                                                                    |
 | [govulncheck](https://github.com/golang/vuln)                                                    | Checks FLTR and Ramekin for known vulnerabilities in the code they call         | Star on GitHub                                                                                                    |
 | [KDE Plasma](https://kde.org/plasma-desktop/)                                                    | The desktop and terminal                                                        | [GitHub Sponsors](https://github.com/sponsors/KDE), [Donate](https://kde.org/community/donations/)                |
+| [lego](https://github.com/go-acme/lego)                                                          | Gets the my.fltr.us certificate from Let's Encrypt                              | Star on GitHub                                                                                                    |
 | [OpenJDK](https://github.com/openjdk/jdk) and [Gradle](https://github.com/gradle/gradle)         | Build the Android app                                                           | Star on GitHub                                                                                                    |
 | [OpenSSH](https://www.openssh.com/)                                                              | Git over SSH to GitHub                                                          | [Donate](https://www.openssh.com/donations.html)                                                                  |
 | [Prettier](https://github.com/prettier/prettier)                                                 | Formats Markdown, JSON, YAML, HTML, CSS and JavaScript, and checks every commit | [Open Collective](https://opencollective.com/prettier)                                                            |
@@ -81,11 +82,13 @@ The open source tools FLTR is developed, built and released with.
 
 ## Services
 
-| Service                                                                      | What FLTR uses it for                                                               |
-| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [Claude](https://claude.ai/) by Anthropic                                    | AI assistant for writing, reviewing and testing code, and for releases              |
-| [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                          |
-| [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                                       |
-| [Safe Surfer](https://safesurfer.io/)                                        | The appliance's default upstream DNS resolvers, which add family-friendly filtering |
+| Service                                                                      | What FLTR uses it for                                                                                          |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| [Claude](https://claude.ai/) by Anthropic                                    | AI assistant for writing, reviewing and testing code, and for releases                                         |
+| [DreamHost](https://www.dreamhost.com/)                                      | Hosts the public my.fltr.us page, and its DNS API proves the domain for the appliance's my.fltr.us certificate |
+| [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                                                     |
+| [Let's Encrypt](https://letsencrypt.org/)                                    | The publicly trusted certificate the appliance serves https://my.fltr.us with                                  |
+| [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                                                                  |
+| [Safe Surfer](https://safesurfer.io/)                                        | The appliance's default upstream DNS resolvers, which add family-friendly filtering                            |
 
 Missing someone? Please [open an issue](https://github.com/ascension-association/FLTR/issues) or a pull request.
