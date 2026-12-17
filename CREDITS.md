@@ -56,6 +56,12 @@ The operating system, update platform and libraries the FLTR appliance runs on.
 | [OkHttp](https://github.com/square/okhttp)                                                                                                                                                     | Talks to the appliance                     | Star on GitHub |
 | [ZXing Android Embedded](https://github.com/journeyapps/zxing-android-embedded) by JourneyApps                                                                                                 | Scans the pairing QR code                  | Star on GitHub |
 
+## The relay
+
+| Project                                          | What FLTR uses it for                                                                                   | Support        |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | -------------- |
+| [go-libp2p](https://github.com/libp2p/go-libp2p) | The relay that lets a parent's phone reach the appliance from anywhere, and the hole punching around it | Star on GitHub |
+
 ## Development
 
 The open source tools FLTR is developed, built and released with.
@@ -89,6 +95,7 @@ The open source tools FLTR is developed, built and released with.
 | [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                                                     |
 | [Let's Encrypt](https://letsencrypt.org/)                                    | The publicly trusted certificate the appliance serves https://my.fltr.us with                                  |
 | [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                                                                  |
+| [RackNerd](https://www.racknerd.com/)                                        | The virtual server FLTR's relay is tested on                                                                   |
 | [Safe Surfer](https://safesurfer.io/)                                        | The appliance's default upstream DNS resolvers, which add family-friendly filtering                            |
 
 Missing someone? Please [open an issue](https://github.com/ascension-association/FLTR/issues) or a pull request.
