@@ -95,7 +95,7 @@ The open source tools FLTR is developed, built and released with.
 | [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                                                     |
 | [Let's Encrypt](https://letsencrypt.org/)                                    | The publicly trusted certificate the appliance serves https://my.fltr.us with                                  |
 | [LibreSpeed](https://librespeed.org/) and the sponsors of its public servers | The appliance's on-demand internet speed test                                                                  |
-| [RackNerd](https://www.racknerd.com/)                                        | The virtual servers FLTR's relays are tested on, in Los Angeles and Toronto                                   |
+| [RackNerd](https://www.racknerd.com/)                                        | The virtual servers FLTR's relays are tested on, in Los Angeles and Toronto                                    |
 | [Safe Surfer](https://safesurfer.io/)                                        | The appliance's default upstream DNS resolvers, which add family-friendly filtering                            |
 
 Missing someone? Please [open an issue](https://github.com/ascension-association/FLTR/issues) or a pull request.
