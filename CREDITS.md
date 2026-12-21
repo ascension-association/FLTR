@@ -62,9 +62,9 @@ The operating system, update platform and libraries the FLTR appliance runs on.
 
 ## The relay
 
-| Project                                          | What FLTR uses it for                                                                                   | Support        |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | -------------- |
-| [go-libp2p](https://github.com/libp2p/go-libp2p) | The relay that lets a parent's phone reach the appliance from anywhere, and the hole punching around it | Star on GitHub |
+| Project                                          | What FLTR uses it for                                                                                                                                                   | Support        |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| [go-libp2p](https://github.com/libp2p/go-libp2p) | The relay, and the appliance's and app's connections through it, that let a parent's phone reach the appliance from anywhere, with hole punching for direct connections | Star on GitHub |
 
 ## Development
 
