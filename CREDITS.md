@@ -91,6 +91,21 @@ The open source tools FLTR is developed, built and released with.
 | [yay](https://github.com/Jguer/yay) by Jguer                                                     | Installs packages from the Arch User Repository                                 | [GitHub Sponsors](https://github.com/sponsors/Jguer)                                                              |
 | [Zig](https://ziglang.org/)                                                                      | Cross-compiles nDPI for the appliance                                           | [Zig Software Foundation](https://ziglang.org/zsf)                                                                |
 
+## VSCodium extensions
+
+The extensions FLTR's code editor runs.
+
+| Extension                                                                                                | What FLTR uses it for                                                      | Support                                                |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------ |
+| [CC History](https://github.com/anindosarker/cc-history-extension) by Anindo Sarker                      | Browses and searches past Claude Code sessions                             | Star on GitHub                                         |
+| [Claude Code](https://github.com/anthropics/claude-code) by Anthropic                                    | The AI assistant, in the editor                                            | Star on GitHub                                         |
+| [Claude Code and Codex Assist](https://github.com/yashagldit/Claude-Code-History-VSCode) by Yash Agarwal | Session history and usage, and lets the AI assistant look up past sessions | Star on GitHub                                         |
+| [CodeRabbit](https://github.com/coderabbitai/vscode-extension)                                           | Code reviews in the editor                                                 | Star on GitHub                                         |
+| [ESLint](https://github.com/microsoft/vscode-eslint) by Microsoft                                        | Checks JavaScript                                                          | Star on GitHub                                         |
+| [Go](https://github.com/golang/vscode-go)                                                                | Go language support                                                        | Star on GitHub                                         |
+| [One Dark Pro](https://github.com/Binaryify/OneDark-Pro) by Binaryify                                    | The editor's color theme                                                   | Star on GitHub                                         |
+| [Prettier](https://github.com/prettier/prettier-vscode)                                                  | Formats files in the editor                                                | [Open Collective](https://opencollective.com/prettier) |
+
 ## Services
 
 | Service                                                                      | What FLTR uses it for                                                                                          |
