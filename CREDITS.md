@@ -103,7 +103,7 @@ The extensions FLTR's code editor runs.
 | [CodeRabbit](https://github.com/coderabbitai/vscode-extension)                                           | Code reviews in the editor                                                 | Star on GitHub                                         |
 | [ESLint](https://github.com/microsoft/vscode-eslint) by Microsoft                                        | Checks JavaScript                                                          | Star on GitHub                                         |
 | [Go](https://github.com/golang/vscode-go)                                                                | Go language support                                                        | Star on GitHub                                         |
-| [One Dark Pro](https://github.com/Binaryify/OneDark-Pro) by Binaryify                                    | The editor's color theme                                                   | Star on GitHub                                         |
+| [One Dark Pro](https://github.com/Binaryify/OneDark-Pro) by Binaryify                                    | A color theme for the editor                                               | Star on GitHub                                         |
 | [Prettier](https://github.com/prettier/prettier-vscode)                                                  | Formats files in the editor                                                | [Open Collective](https://opencollective.com/prettier) |
 
 ## Services
