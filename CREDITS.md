@@ -96,6 +96,7 @@ The open source tools FLTR is developed, built and released with.
 | Service                                                                      | What FLTR uses it for                                                                                          |
 | ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | [Claude](https://claude.ai/) by Anthropic                                    | AI assistant for writing, reviewing and testing code, and for releases                                         |
+| [CodeRabbit](https://www.coderabbit.ai/)                                     | Security scans and code review findings for the appliance                                                      |
 | [DreamHost](https://www.dreamhost.com/)                                      | Hosts the public my.fltr.us page, and its DNS API proves the domain for the appliance's my.fltr.us certificate |
 | [GitHub](https://github.com/)                                                | Code hosting, builds and release downloads                                                                     |
 | [Let's Encrypt](https://letsencrypt.org/)                                    | The publicly trusted certificate the appliance serves https://my.fltr.us with                                  |
